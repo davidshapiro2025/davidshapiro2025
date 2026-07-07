@@ -1,16 +1,14 @@
-## Hi there 👋
+# David Shapiro
 
-<!--
-**davidshapiro2025/davidshapiro2025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm David Shapiro, an Austin real estate agent. I bought my first home at 20 and now lead The Shapiro Group, helping buyers and investors.
 
-Here are some ideas to get you started:
+Website: [davidshapiro.co](https://davidshapiro.co)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Writing
+
+- [June 2026 Austin Real Estate Market Update](https://davidshapiro.co/june-2026-austin-real-estate-market-update/)
+- [Lake Austin Masterpiece](https://davidshapiro.co/lake-austin-masterpiece/)
+- [May 2026 Austin Real Estate Market Update](https://davidshapiro.co/may-2026-austin-real-estate-market-update/)
+- [April 2026 Austin Real Estate Market Update](https://davidshapiro.co/april-2026-austin-real-estate-market-update/)
+- [March 2026 Austin Real Estate Market Update](https://davidshapiro.co/march-2026-austin-real-estate-market-update/)
+- [February 2026 Austin Real Estate Market Report](https://davidshapiro.co/february-2026-austin-real-estate-market-report/)
